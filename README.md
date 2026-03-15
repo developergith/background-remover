@@ -20,7 +20,7 @@ React + Tailwind + Serverless Functions
 
 ## Demo
 
-Live demo: (add Netlify link)
+ https://background-erase.netlify.app/
 
 ## Installation
 
