@@ -15,7 +15,7 @@ import UserSyncHandler from "./components/UserSyncHandler/UserSyncHandler";
 
 const App = () => {
   return <div>
-     <UserSyncHandler/>
+     {/* <UserSyncHandler /> */}
       <Menubar/>
     <Toaster/>
     <Routes>

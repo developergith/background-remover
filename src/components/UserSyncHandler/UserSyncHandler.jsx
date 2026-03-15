@@ -33,7 +33,7 @@ const UserSyncHandler=()=>{
                     console.log(userData);
                     console.log(token);
 
-                   const response=await axios.post(backendUrl+"/users",userData, {headers:{"Authorization":`Bearer ${token}`}});
+                   const response= //await axios.post(backendUrl+"/users",userData, {headers:{"Authorization":`Bearer ${token}`}});
 
                    console.log(response);
                    if(response.data.success===true)
